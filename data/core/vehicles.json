@@ -1,0 +1,99 @@
+[
+  {"make": "Toyota", "models": [
+    {"model": "Yaris Ativ", "year_from": 2017, "year_to": 2026, "powertrains": ["gasoline"]},
+    {"model": "Corolla Cross", "year_from": 2020, "year_to": 2026, "powertrains": ["gasoline", "hev"]},
+    {"model": "Hilux Revo", "year_from": 2015, "year_to": 2026, "powertrains": ["diesel", "gasoline"]},
+    {"model": "Fortuner", "year_from": 2015, "year_to": 2026, "powertrains": ["diesel"]},
+    {"model": "Camry", "year_from": 2012, "year_to": 2026, "powertrains": ["gasoline", "hev"]}
+  ]},
+  {"make": "Isuzu", "models": [
+    {"model": "D-Max", "year_from": 2012, "year_to": 2026, "powertrains": ["diesel"]},
+    {"model": "MU-X", "year_from": 2013, "year_to": 2026, "powertrains": ["diesel"]}
+  ]},
+  {"make": "Honda", "models": [
+    {"model": "City", "year_from": 2014, "year_to": 2026, "powertrains": ["gasoline", "hev"]},
+    {"model": "Civic", "year_from": 2012, "year_to": 2026, "powertrains": ["gasoline", "hev"]},
+    {"model": "HR-V", "year_from": 2015, "year_to": 2026, "powertrains": ["gasoline", "hev"]},
+    {"model": "CR-V", "year_from": 2013, "year_to": 2026, "powertrains": ["gasoline", "diesel", "hev"]}
+  ]},
+  {"make": "Mitsubishi", "models": [
+    {"model": "Triton", "year_from": 2015, "year_to": 2026, "powertrains": ["diesel"]},
+    {"model": "Pajero Sport", "year_from": 2015, "year_to": 2026, "powertrains": ["diesel"]},
+    {"model": "Xpander", "year_from": 2018, "year_to": 2026, "powertrains": ["gasoline", "hev"]}
+  ]},
+  {"make": "Nissan", "models": [
+    {"model": "March", "year_from": 2010, "year_to": 2022, "powertrains": ["gasoline"]},
+    {"model": "Almera", "year_from": 2011, "year_to": 2026, "powertrains": ["gasoline"]},
+    {"model": "Kicks", "year_from": 2020, "year_to": 2026, "powertrains": ["hev"]},
+    {"model": "Navara", "year_from": 2014, "year_to": 2026, "powertrains": ["diesel"]}
+  ]},
+  {"make": "Mazda", "models": [
+    {"model": "Mazda2", "year_from": 2015, "year_to": 2026, "powertrains": ["gasoline", "diesel"]},
+    {"model": "Mazda3", "year_from": 2014, "year_to": 2026, "powertrains": ["gasoline"]},
+    {"model": "CX-30", "year_from": 2020, "year_to": 2026, "powertrains": ["gasoline"]}
+  ]},
+  {"make": "Suzuki", "models": [
+    {"model": "Swift", "year_from": 2012, "year_to": 2026, "powertrains": ["gasoline"]},
+    {"model": "XL7", "year_from": 2020, "year_to": 2026, "powertrains": ["gasoline", "hev"]}
+  ]},
+  {"make": "Subaru", "models": [
+    {"model": "Forester", "year_from": 2014, "year_to": 2026, "powertrains": ["gasoline"]},
+    {"model": "XV / Crosstrek", "year_from": 2013, "year_to": 2026, "powertrains": ["gasoline"]}
+  ]},
+  {"make": "BYD", "models": [
+    {"model": "Atto 3", "year_from": 2022, "year_to": 2026, "powertrains": ["bev"]},
+    {"model": "Dolphin", "year_from": 2023, "year_to": 2026, "powertrains": ["bev"]},
+    {"model": "Seal", "year_from": 2023, "year_to": 2026, "powertrains": ["bev"]},
+    {"model": "Sealion 6 DM-i", "year_from": 2024, "year_to": 2026, "powertrains": ["phev"]}
+  ]},
+  {"make": "MG", "models": [
+    {"model": "MG4 Electric", "year_from": 2022, "year_to": 2026, "powertrains": ["bev"]},
+    {"model": "MG ZS", "year_from": 2018, "year_to": 2026, "powertrains": ["gasoline", "bev"]},
+    {"model": "MG3 Hybrid+", "year_from": 2024, "year_to": 2026, "powertrains": ["hev"]}
+  ]},
+  {"make": "GWM", "models": [
+    {"model": "Haval H6", "year_from": 2021, "year_to": 2026, "powertrains": ["hev", "phev"]},
+    {"model": "ORA Good Cat", "year_from": 2021, "year_to": 2026, "powertrains": ["bev"]},
+    {"model": "Tank 300", "year_from": 2023, "year_to": 2026, "powertrains": ["hev"]}
+  ]},
+  {"make": "Changan/Deepal", "models": [
+    {"model": "Deepal S07", "year_from": 2023, "year_to": 2026, "powertrains": ["bev"]},
+    {"model": "Deepal L07", "year_from": 2023, "year_to": 2026, "powertrains": ["bev"]}
+  ]},
+  {"make": "GAC AION", "models": [
+    {"model": "AION Y Plus", "year_from": 2023, "year_to": 2026, "powertrains": ["bev"]},
+    {"model": "AION ES", "year_from": 2023, "year_to": 2026, "powertrains": ["bev"]}
+  ]},
+  {"make": "Neta", "models": [
+    {"model": "Neta V-II", "year_from": 2022, "year_to": 2026, "powertrains": ["bev"]},
+    {"model": "Neta X", "year_from": 2024, "year_to": 2026, "powertrains": ["bev"]}
+  ]},
+  {"make": "Chery", "models": [
+    {"model": "OMODA C5 EV", "year_from": 2024, "year_to": 2026, "powertrains": ["bev"]},
+    {"model": "JAECOO 6 EV", "year_from": 2024, "year_to": 2026, "powertrains": ["bev"]}
+  ]},
+  {"make": "Ford", "models": [
+    {"model": "Ranger", "year_from": 2015, "year_to": 2026, "powertrains": ["diesel"]},
+    {"model": "Everest", "year_from": 2015, "year_to": 2026, "powertrains": ["diesel"]}
+  ]},
+  {"make": "Hyundai", "models": [
+    {"model": "Staria", "year_from": 2021, "year_to": 2026, "powertrains": ["diesel"]},
+    {"model": "IONIQ 5", "year_from": 2023, "year_to": 2026, "powertrains": ["bev"]}
+  ]},
+  {"make": "Kia", "models": [
+    {"model": "Carnival", "year_from": 2020, "year_to": 2026, "powertrains": ["diesel"]},
+    {"model": "EV5", "year_from": 2024, "year_to": 2026, "powertrains": ["bev"]}
+  ]},
+  {"make": "Mercedes-Benz", "models": [
+    {"model": "C-Class", "year_from": 2015, "year_to": 2026, "powertrains": ["gasoline", "diesel", "phev"]},
+    {"model": "GLC", "year_from": 2016, "year_to": 2026, "powertrains": ["diesel", "phev"]}
+  ]},
+  {"make": "BMW", "models": [
+    {"model": "3 Series", "year_from": 2015, "year_to": 2026, "powertrains": ["gasoline", "diesel", "phev"]},
+    {"model": "X1", "year_from": 2016, "year_to": 2026, "powertrains": ["gasoline", "diesel", "bev"]}
+  ]},
+  {"make": "Volvo", "models": [
+    {"model": "XC40 / EX40", "year_from": 2020, "year_to": 2026, "powertrains": ["phev", "bev"]},
+    {"model": "EX30", "year_from": 2024, "year_to": 2026, "powertrains": ["bev"]}
+  ]}
+]

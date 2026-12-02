@@ -1,0 +1,32 @@
+{
+  "headlines": {
+    "DIY_SAFE": "You can check or fix the basics yourself",
+    "SELF_CHECK_FIRST": "Do a quick check first, then visit a shop if it stays on",
+    "VISIT_SERVICE": "Have a mechanic or dealer inspect the car",
+    "STOP_IMMEDIATELY": "Stop driving right away and have the car towed"
+  },
+  "when_to_visit": {
+    "DIY_SAFE": "If the warning light stays on after 2 or 3 drives, or the car feels off, take it to a shop.",
+    "SELF_CHECK_FIRST": "If you find nothing loose or the warning light stays on, have a mechanic check it.",
+    "VISIT_SERVICE": "Book a shop visit soon. Avoid long drives and hard acceleration.",
+    "STOP_IMMEDIATELY": "Pull over in a safe spot, shut off the engine, and call a tow truck to a service center."
+  },
+  "default_risk": {
+    "DIY_SAFE": "Not an immediate hazard, but leaving it alone keeps the warning light on and can hurt fuel economy.",
+    "SELF_CHECK_FIRST": "Ignoring it can increase fuel use and wear out related parts faster.",
+    "VISIT_SERVICE": "Continuing to drive can damage other parts or create a safety hazard.",
+    "STOP_IMMEDIATELY": "Continuing to drive risks severe engine damage or a serious safety hazard."
+  },
+  "no_faults_headline": "No fault codes found",
+  "no_faults_summary": "The ECU has no stored fault codes and the check engine light is off.",
+  "no_faults_risk": "No risk from fault codes right now.",
+  "bev_empty_headline": "No standard OBD-II codes found (EV modules may not appear)",
+  "bev_empty_summary": "Standard OBD-II scanners usually cannot read codes from the battery management system (BMS) or high-voltage modules on a full EV. Reading those takes UDS protocols or a dealer scan tool.",
+  "bev_empty_risk": "If the dashboard still shows a warning light or service message, do not assume the car is fine. Have a dealer scan it with model-specific tools.",
+  "mil_on_no_codes_summary": "No fault codes were returned, but the check engine light is not confirmed off. Scan again or have a mechanic check the car.",
+  "mil_flashing_summary": "A flashing check engine light signals a severe problem that can overheat the catalytic converter or damage the engine.",
+  "hv_warning_note": "High voltage warning (hybrid/EV): never touch orange cables, the high-voltage battery, or the inverter yourself.",
+  "generic_fallback_tpl": "{raw_description_en} (no curated plain-language guide yet; have a mechanic confirm the exact cause)",
+  "manufacturer_fallback_tpl": "Manufacturer-specific code ({code}) is not in our database yet. Have a dealer or specialist check it with a model-specific scanner.",
+  "disclaimer": "This guide helps with an initial check and does not replace a mechanic's inspection. If you are unsure or the car feels unsafe, pull over and get help."
+}

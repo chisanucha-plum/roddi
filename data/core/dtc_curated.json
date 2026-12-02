@@ -1,0 +1,310 @@
+{
+  "P0456": {
+    "system_group": "emission_evap",
+    "raw_description_en": "Evaporative Emission System Leak Detected (Very Small Leak)",
+    "tier": "DIY_SAFE",
+    "can_drive": "normal",
+    "diy_allowed": true
+  },
+  "P0457": {
+    "system_group": "emission_evap",
+    "raw_description_en": "Evaporative Emission System Leak Detected (Fuel Cap Loose/Off)",
+    "tier": "DIY_SAFE",
+    "can_drive": "normal",
+    "diy_allowed": true
+  },
+  "P0455": {
+    "system_group": "emission_evap",
+    "raw_description_en": "Evaporative Emission System Leak Detected (Gross Leak)",
+    "tier": "SELF_CHECK_FIRST",
+    "can_drive": "normal",
+    "diy_allowed": true
+  },
+  "P0171": {
+    "system_group": "fuel_air_metering",
+    "raw_description_en": "System Too Lean (Bank 1)",
+    "tier": "SELF_CHECK_FIRST",
+    "can_drive": "caution_short_distance",
+    "diy_allowed": true
+  },
+  "P0172": {
+    "system_group": "fuel_air_metering",
+    "raw_description_en": "System Too Rich (Bank 1)",
+    "tier": "SELF_CHECK_FIRST",
+    "can_drive": "caution_short_distance",
+    "diy_allowed": true
+  },
+  "P0300": {
+    "system_group": "ignition_misfire",
+    "raw_description_en": "Random/Multiple Cylinder Misfire Detected",
+    "tier": "VISIT_SERVICE",
+    "can_drive": "caution_short_distance",
+    "diy_allowed": false
+  },
+  "P0301": {
+    "system_group": "ignition_misfire",
+    "raw_description_en": "Cylinder 1 Misfire Detected",
+    "tier": "VISIT_SERVICE",
+    "can_drive": "caution_short_distance",
+    "diy_allowed": false
+  },
+  "P0302": {
+    "system_group": "ignition_misfire",
+    "raw_description_en": "Cylinder 2 Misfire Detected",
+    "tier": "VISIT_SERVICE",
+    "can_drive": "caution_short_distance",
+    "diy_allowed": false
+  },
+  "P0303": {
+    "system_group": "ignition_misfire",
+    "raw_description_en": "Cylinder 3 Misfire Detected",
+    "tier": "VISIT_SERVICE",
+    "can_drive": "caution_short_distance",
+    "diy_allowed": false
+  },
+  "P0304": {
+    "system_group": "ignition_misfire",
+    "raw_description_en": "Cylinder 4 Misfire Detected",
+    "tier": "VISIT_SERVICE",
+    "can_drive": "caution_short_distance",
+    "diy_allowed": false
+  },
+  "P0400": {
+    "system_group": "emission_egr",
+    "raw_description_en": "Exhaust Gas Recirculation (EGR) Flow Malfunction",
+    "tier": "SELF_CHECK_FIRST",
+    "can_drive": "caution_short_distance",
+    "diy_allowed": true
+  },
+  "P0420": {
+    "system_group": "emission_catalyst",
+    "raw_description_en": "Catalyst System Efficiency Below Threshold (Bank 1)",
+    "tier": "VISIT_SERVICE",
+    "can_drive": "caution_short_distance",
+    "diy_allowed": false
+  },
+  "P0128": {
+    "system_group": "cooling_system",
+    "raw_description_en": "Coolant Thermostat (Coolant Temperature Below Thermostat Regulating Temperature)",
+    "tier": "SELF_CHECK_FIRST",
+    "can_drive": "caution_short_distance",
+    "diy_allowed": true
+  },
+  "P0126": {
+    "system_group": "cooling_system",
+    "raw_description_en": "Insufficient Coolant Temperature for Stable Operation",
+    "tier": "VISIT_SERVICE",
+    "can_drive": "caution_short_distance",
+    "diy_allowed": false
+  },
+  "P0562": {
+    "system_group": "electrical_12v",
+    "raw_description_en": "System Voltage Low",
+    "tier": "SELF_CHECK_FIRST",
+    "can_drive": "caution_short_distance",
+    "diy_allowed": true
+  },
+  "P0524": {
+    "system_group": "engine_oil_pressure",
+    "raw_description_en": "Engine Oil Pressure Too Low",
+    "tier": "STOP_IMMEDIATELY",
+    "can_drive": "do_not_drive",
+    "diy_allowed": false
+  },
+  "P055F": {
+    "system_group": "engine_oil_pressure",
+    "raw_description_en": "Engine Oil Pressure Out of Range",
+    "tier": "STOP_IMMEDIATELY",
+    "can_drive": "do_not_drive",
+    "diy_allowed": false
+  },
+  "P06DD": {
+    "system_group": "engine_oil_pressure",
+    "raw_description_en": "Engine Oil Pressure Control Circuit Stuck Off",
+    "tier": "STOP_IMMEDIATELY",
+    "can_drive": "do_not_drive",
+    "diy_allowed": false
+  },
+  "P252F": {
+    "system_group": "engine_oil_pressure",
+    "raw_description_en": "Engine Oil Level Too High (Oil Dilution)",
+    "tier": "STOP_IMMEDIATELY",
+    "can_drive": "do_not_drive",
+    "diy_allowed": false
+  },
+  "P0217": {
+    "system_group": "cooling_system",
+    "raw_description_en": "Engine Coolant Over Temperature Condition",
+    "tier": "STOP_IMMEDIATELY",
+    "can_drive": "do_not_drive",
+    "diy_allowed": false
+  },
+  "P0218": {
+    "system_group": "transmission",
+    "raw_description_en": "Transmission Fluid Over Temperature Condition",
+    "tier": "STOP_IMMEDIATELY",
+    "can_drive": "do_not_drive",
+    "diy_allowed": false
+  },
+  "P261B": {
+    "system_group": "cooling_system",
+    "raw_description_en": "Coolant Pump B Control Circuit Stuck",
+    "tier": "STOP_IMMEDIATELY",
+    "can_drive": "do_not_drive",
+    "diy_allowed": false
+  },
+  "P0016": {
+    "system_group": "ignition_timing",
+    "raw_description_en": "Crankshaft Position - Camshaft Position Correlation (Bank 1 Sensor A)",
+    "tier": "STOP_IMMEDIATELY",
+    "can_drive": "do_not_drive",
+    "diy_allowed": false
+  },
+  "P0087": {
+    "system_group": "fuel_injection",
+    "raw_description_en": "Fuel Rail/System Pressure Too Low",
+    "tier": "VISIT_SERVICE",
+    "can_drive": "caution_short_distance",
+    "diy_allowed": false
+  },
+  "P0088": {
+    "system_group": "fuel_injection",
+    "raw_description_en": "Fuel Rail/System Pressure Too High",
+    "tier": "STOP_IMMEDIATELY",
+    "can_drive": "do_not_drive",
+    "diy_allowed": false
+  },
+  "P0093": {
+    "system_group": "fuel_injection",
+    "raw_description_en": "Fuel System Leak Detected (Large Leak)",
+    "tier": "STOP_IMMEDIATELY",
+    "can_drive": "do_not_drive",
+    "diy_allowed": false
+  },
+  "P2463": {
+    "system_group": "dpf_aftertreatment",
+    "raw_description_en": "Diesel Particulate Filter Restriction - Soot Accumulation",
+    "tier": "VISIT_SERVICE",
+    "can_drive": "caution_short_distance",
+    "diy_allowed": false
+  },
+  "P2002": {
+    "system_group": "dpf_aftertreatment",
+    "raw_description_en": "Diesel Particulate Filter Efficiency Below Threshold (Bank 1)",
+    "tier": "VISIT_SERVICE",
+    "can_drive": "caution_short_distance",
+    "diy_allowed": false
+  },
+  "P2458": {
+    "system_group": "dpf_aftertreatment",
+    "raw_description_en": "Diesel Particulate Filter Regeneration Duration",
+    "tier": "VISIT_SERVICE",
+    "can_drive": "caution_short_distance",
+    "diy_allowed": false
+  },
+  "P242F": {
+    "system_group": "dpf_aftertreatment",
+    "raw_description_en": "Diesel Particulate Filter Restriction - Ash Accumulation",
+    "tier": "VISIT_SERVICE",
+    "can_drive": "caution_short_distance",
+    "diy_allowed": false
+  },
+  "P2457": {
+    "system_group": "egr_cooler",
+    "raw_description_en": "Exhaust Gas Recirculation Cooling System Performance",
+    "tier": "VISIT_SERVICE",
+    "can_drive": "caution_short_distance",
+    "diy_allowed": false
+  },
+  "P20EE": {
+    "system_group": "dpf_aftertreatment",
+    "raw_description_en": "SCR NOx Catalyst Efficiency Below Threshold (Bank 1)",
+    "tier": "VISIT_SERVICE",
+    "can_drive": "caution_short_distance",
+    "diy_allowed": false
+  },
+  "P0471": {
+    "system_group": "dpf_aftertreatment",
+    "raw_description_en": "Exhaust Pressure Sensor A Circuit Range/Performance",
+    "tier": "VISIT_SERVICE",
+    "can_drive": "caution_short_distance",
+    "diy_allowed": false
+  },
+  "P0841": {
+    "system_group": "transmission",
+    "raw_description_en": "Transmission Fluid Pressure Sensor/Switch A Circuit Range/Performance",
+    "tier": "VISIT_SERVICE",
+    "can_drive": "caution_short_distance",
+    "diy_allowed": false
+  },
+  "P0868": {
+    "system_group": "transmission",
+    "raw_description_en": "Transmission Fluid Pressure Low",
+    "tier": "VISIT_SERVICE",
+    "can_drive": "caution_short_distance",
+    "diy_allowed": false
+  },
+  "P2764": {
+    "system_group": "transmission",
+    "raw_description_en": "Torque Converter Clutch Pressure Control Solenoid Control Circuit Low",
+    "tier": "VISIT_SERVICE",
+    "can_drive": "caution_short_distance",
+    "diy_allowed": false
+  },
+  "P2646": {
+    "system_group": "ignition_timing",
+    "raw_description_en": "A Rocker Arm Actuator System Performance/Stuck Off (Bank 1)",
+    "tier": "VISIT_SERVICE",
+    "can_drive": "caution_short_distance",
+    "diy_allowed": false
+  },
+  "P052E": {
+    "system_group": "emission_evap",
+    "raw_description_en": "Positive Crankcase Ventilation Regulator Valve Performance",
+    "tier": "VISIT_SERVICE",
+    "can_drive": "caution_short_distance",
+    "diy_allowed": false
+  },
+  "P0A80": {
+    "system_group": "hybrid_ev_hv",
+    "raw_description_en": "Replace Hybrid/EV Battery Pack",
+    "tier": "VISIT_SERVICE",
+    "can_drive": "caution_short_distance",
+    "diy_allowed": false
+  },
+  "P0AA6": {
+    "system_group": "hybrid_ev_hv",
+    "raw_description_en": "Hybrid/EV Battery Voltage System Isolation Fault",
+    "tier": "STOP_IMMEDIATELY",
+    "can_drive": "do_not_drive",
+    "diy_allowed": false
+  },
+  "P0A7E": {
+    "system_group": "hybrid_ev_hv",
+    "raw_description_en": "Hybrid/EV Battery Pack Over Temperature",
+    "tier": "STOP_IMMEDIATELY",
+    "can_drive": "do_not_drive",
+    "diy_allowed": false
+  },
+  "P0A93": {
+    "system_group": "hybrid_ev_hv",
+    "raw_description_en": "Inverter A Cooling System Performance",
+    "tier": "STOP_IMMEDIATELY",
+    "can_drive": "do_not_drive",
+    "diy_allowed": false
+  },
+  "P0A94": {
+    "system_group": "hybrid_ev_hv",
+    "raw_description_en": "DC/DC Converter Performance",
+    "tier": "STOP_IMMEDIATELY",
+    "can_drive": "do_not_drive",
+    "diy_allowed": false
+  },
+  "U0111": {
+    "system_group": "network_can",
+    "raw_description_en": "Lost Communication With Battery Energy Control Module A",
+    "tier": "VISIT_SERVICE",
+    "can_drive": "caution_short_distance",
+    "diy_allowed": false
+  }
+}

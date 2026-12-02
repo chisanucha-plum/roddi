@@ -1,0 +1,128 @@
+{
+  "ford": {
+    "P1299": {
+      "plain_explanation": "The cylinder head overheated, so the ECU shut down selected cylinders to protect the engine. On Ford vehicles, this is often caused by a leaking radiator or EGR cooler.",
+      "diy_steps": [],
+      "risk_if_ignored": "Can warp the cylinder head or destroy the entire engine. Pull over, shut off the engine, and call a tow truck right away."
+    }
+  },
+  "hyundai": {
+    "P1A90": {
+      "plain_explanation": "The ICCU power converter has a fault, so the 12V battery will not charge (matches the Hyundai IONIQ 5 ICCU recall).",
+      "diy_steps": [],
+      "risk_if_ignored": "The car can cut power and shut down on the road within a short drive. Pull into a safe spot and have it towed to a service center."
+    },
+    "P1186": {
+      "plain_explanation": "Diesel fuel pressure in the common rail dropped below the minimum limit. Common causes are a clogged diesel filter, a failing high-pressure pump, or leaking injectors.",
+      "diy_steps": [],
+      "risk_if_ignored": "The car may stall while driving or drop into a speed-limited limp mode."
+    }
+  },
+  "kia": {
+    "P1186": {
+      "plain_explanation": "Diesel fuel pressure in the common rail dropped below the minimum limit. Common causes are a clogged diesel filter, a failing high-pressure pump, or leaking injectors.",
+      "diy_steps": [],
+      "risk_if_ignored": "The car may stall while driving or drop into a speed-limited limp mode."
+    }
+  },
+  "isuzu": {
+    "P1095": {
+      "plain_explanation": "The pressure relief valve on the common rail popped open, which means fuel pressure spiked too high (often from a stuck SCV valve).",
+      "diy_steps": [],
+      "risk_if_ignored": "Risk of a high-pressure fuel leak, fire, or sudden stalling while driving."
+    },
+    "P1093": {
+      "plain_explanation": "Diesel rail pressure drops under acceleration. Common causes are a clogged fuel filter, a dirty SCV valve, or excessive injector return flow.",
+      "diy_steps": [],
+      "risk_if_ignored": "Loss of passing power and a risk of the engine stalling."
+    },
+    "P1094": {
+      "plain_explanation": "Diesel rail pressure dropped abnormally because the fuel system is not supplying enough fuel.",
+      "diy_steps": [],
+      "risk_if_ignored": "The engine can hesitate or stall while driving."
+    }
+  },
+  "mitsubishi": {
+    "P1272": {
+      "plain_explanation": "The diesel rail pressure limiter valve opened because common-rail pressure spiked above its safe limit.",
+      "diy_steps": [],
+      "risk_if_ignored": "Risk of a high-pressure fuel line leak, fire, or sudden engine shutdown."
+    },
+    "P1498": {
+      "plain_explanation": "Soot buildup in the DPF has passed the limit the car can clear on its own. A service center needs to clean or service-regenerate it.",
+      "diy_steps": [],
+      "risk_if_ignored": "The car will cut power, and failed regenerations can dilute the engine oil with diesel fuel."
+    }
+  },
+  "nissan": {
+    "P31E7": {
+      "plain_explanation": "The control module locked out the Nissan e-POWER hybrid system from restarting to prevent a high-voltage hazard.",
+      "diy_steps": [],
+      "risk_if_ignored": "The system shut down due to a high-voltage safety risk. Do not try to reset it yourself; have the car towed to a dealer."
+    },
+    "P17F0": {
+      "plain_explanation": "The CVT detected judder or belt slip inside the pulley assembly.",
+      "diy_steps": [],
+      "risk_if_ignored": "Continuing to drive can snap the CVT belt and destroy the entire transmission."
+    },
+    "P17F1": {
+      "plain_explanation": "The CVT detected judder caused by abnormal fluid pressure in the valve body.",
+      "diy_steps": [],
+      "risk_if_ignored": "Low transmission pressure causes rapid, heavy wear on the CVT belt and pulleys."
+    }
+  },
+  "toyota": {
+    "P3000": {
+      "plain_explanation": "The hybrid battery control system flagged a fault. A dealer scan tool is needed to read the sub-codes inside the battery module.",
+      "diy_steps": [],
+      "risk_if_ignored": "The hybrid system may shut down while driving. Never open the battery pack yourself."
+    },
+    "P1229": {
+      "plain_explanation": "The high-pressure fuel pump or SCV valve is sticking or feeding too much diesel fuel.",
+      "diy_steps": [],
+      "risk_if_ignored": "Erratic fuel rail pressure can stall the engine or damage the injectors."
+    },
+    "P1251": {
+      "plain_explanation": "The step motor controlling the variable-nozzle turbocharger (VNT) vanes is stuck or causing overboost.",
+      "diy_steps": [],
+      "risk_if_ignored": "The car drops into limp mode and the turbocharger can be damaged."
+    },
+    "P1601": {
+      "plain_explanation": "The diesel injector compensation codes stored in the ECU are mismatched or not registered.",
+      "diy_steps": [],
+      "risk_if_ignored": "Causes engine knocking, higher fuel use, and rapid soot buildup."
+    },
+    "P1604": {
+      "plain_explanation": "The ECU recorded hard starting or the engine stalling right after startup.",
+      "diy_steps": [],
+      "risk_if_ignored": "The car may fail to start after you park it."
+    },
+    "P3190": {
+      "plain_explanation": "The gasoline engine in the hybrid system is producing low power. Possible causes include running out of fuel, a dirty throttle body, or a fuel delivery issue.",
+      "diy_steps": [],
+      "risk_if_ignored": "The hybrid battery will drain completely and the car will stop moving."
+    }
+  },
+  "mg": {
+    "P1B65": {
+      "plain_explanation": "The drive motor or inverter (MCU) reported a fault.",
+      "diy_steps": [],
+      "risk_if_ignored": "The car may cut drive power suddenly. Have a dealer inspect it with a model-specific scanner."
+    },
+    "P1B41": {
+      "plain_explanation": "The high-voltage control system or drive unit reported a fault.",
+      "diy_steps": [],
+      "risk_if_ignored": "The system may shut off high-voltage power, leaving the car unable to drive."
+    },
+    "P1B07": {
+      "plain_explanation": "The battery management system (BMS) flagged a condition that can shut down the high-voltage system.",
+      "diy_steps": [],
+      "risk_if_ignored": "The car may cut high-voltage power, preventing restart or shutting down mid-drive."
+    },
+    "P1B40": {
+      "plain_explanation": "The BMS detected a fault in the high-voltage battery system.",
+      "diy_steps": [],
+      "risk_if_ignored": "The system may shut down or refuse to charge."
+    }
+  }
+}

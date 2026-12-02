@@ -1,0 +1,372 @@
+{
+  "P0456": {
+    "plain_explanation": "A very small fuel vapor leak was detected. Most often this is a loose fuel cap or a worn cap seal.",
+    "common_causes": [
+      "Fuel cap not tightened properly",
+      "Cracked or worn fuel cap seal",
+      "Small leak in an EVAP vapor hose"
+    ],
+    "symptoms": [
+      "Check engine light stays on, though the car usually drives normally"
+    ],
+    "diy_steps": [
+      "Shut off the engine and remove the fuel cap. Check that the rubber seal is clean and not torn.",
+      "Wipe the filler neck clean, then tighten the cap until it clicks.",
+      "Drive for 2 or 3 trips. If a loose cap caused the code, the warning light usually turns off on its own."
+    ],
+    "risk_if_ignored": "The car stays drivable, but fuel vapor will escape, the warning light will stay on, and the car may fail an emissions test."
+  },
+  "P0457": {
+    "plain_explanation": "The fuel cap is loose or not sealed properly.",
+    "common_causes": [
+      "Fuel cap left loose after refueling",
+      "Worn rubber seal on the fuel cap"
+    ],
+    "symptoms": [
+      "Check engine light stays on while the car drives normally"
+    ],
+    "diy_steps": [
+      "Shut off the engine and inspect the fuel cap.",
+      "Tighten it until it clicks. If the threads are stripped or the rubber seal is torn, replace it with an exact-fit genuine cap."
+    ],
+    "risk_if_ignored": "Fuel vapor escapes into the air and the warning light stays on."
+  },
+  "P0455": {
+    "plain_explanation": "There is a large leak in the fuel vapor system. Common causes are an open fuel cap or a disconnected or cracked EVAP hose.",
+    "common_causes": [
+      "Loose or damaged fuel cap",
+      "Disconnected or cracked EVAP hose",
+      "Stuck purge or vent valve"
+    ],
+    "symptoms": [
+      "Check engine light stays on",
+      "Fuel odor around the car"
+    ],
+    "diy_steps": [
+      "Shut off the engine and check that the fuel cap is tight.",
+      "If you smell strong fuel or see fuel dripping under the car, stop using the car and have it taken to a service center right away."
+    ],
+    "risk_if_ignored": "Fuel economy drops and fuel fumes can reach the cabin or around the car."
+  },
+  "P0171": {
+    "plain_explanation": "Too much air or too little fuel is reaching the engine (lean mixture) on cylinder bank 1.",
+    "common_causes": [
+      "Cracked or disconnected intake or vacuum hose",
+      "Dirty mass airflow (MAF) sensor",
+      "Weak fuel pump or restricted fuel injectors"
+    ],
+    "symptoms": [
+      "Rough idle",
+      "Sluggish acceleration",
+      "Occasional hard starting"
+    ],
+    "diy_steps": [
+      "Shut off the engine and wait for it to cool down.",
+      "Open the hood and inspect the intake hose for loose clamps, cracks, or disconnected lines.",
+      "Check that the air filter box lid is latched shut and the mass airflow (MAF) sensor plug is seated firmly."
+    ],
+    "risk_if_ignored": "The engine can run hot and misfire. Over time, this can damage valves or the catalytic converter."
+  },
+  "P0172": {
+    "plain_explanation": "The engine is getting too much fuel (rich mixture) on cylinder bank 1. On some turbocharged direct-injection gasoline engines, fuel can also leak into the engine oil.",
+    "common_causes": [
+      "Severely clogged air filter",
+      "Leaking fuel injector (common on turbocharged GDI engines)",
+      "Faulty airflow or oxygen sensor reading"
+    ],
+    "symptoms": [
+      "Unusually high fuel consumption",
+      "Raw fuel smell or engine oil level rising above the MAX mark"
+    ],
+    "diy_steps": [
+      "Shut off the engine and wait for it to cool down.",
+      "Inspect the air filter element and replace it if it is heavily clogged.",
+      "Pull the engine oil dipstick. If the oil level is above the MAX mark or smells strongly of gasoline, do not drive the car and have a service center inspect the injectors right away."
+    ],
+    "risk_if_ignored": "Heavy fuel use, fouled spark plugs, and catalytic converter damage. If gasoline mixes into the engine oil, it can cause severe internal engine wear."
+  },
+  "P0300": {
+    "plain_explanation": "Multiple cylinders are misfiring, so the engine is running rough.",
+    "common_causes": [
+      "Worn spark plugs or failing ignition coils",
+      "Air leak or low fuel pressure",
+      "Low engine compression"
+    ],
+    "symptoms": [
+      "Noticeable engine shaking",
+      "Hesitation or loss of power when accelerating",
+      "Check engine light may flash"
+    ],
+    "diy_steps": [],
+    "risk_if_ignored": "Unburned fuel enters the exhaust, overheating and destroying the catalytic converter, which leads to a much higher repair bill."
+  },
+  "P0301": {
+    "plain_explanation": "Cylinder 1 is misfiring, so the engine is not firing on all cylinders.",
+    "common_causes": [
+      "Faulty spark plug or ignition coil on cylinder 1",
+      "Clogged or failing fuel injector on cylinder 1",
+      "Loose ignition coil connector"
+    ],
+    "symptoms": [
+      "Engine shakes at idle and under acceleration",
+      "Noticeable drop in power"
+    ],
+    "diy_steps": [],
+    "risk_if_ignored": "Can damage the catalytic converter and accelerate internal engine wear."
+  },
+  "P0302": {
+    "plain_explanation": "Cylinder 2 is misfiring, so the engine is not firing on all cylinders.",
+    "common_causes": [
+      "Faulty spark plug or ignition coil on cylinder 2",
+      "Clogged or failing fuel injector on cylinder 2"
+    ],
+    "symptoms": [
+      "Engine shaking",
+      "Loss of engine power"
+    ],
+    "diy_steps": [],
+    "risk_if_ignored": "Can damage the catalytic converter and accelerate internal engine wear."
+  },
+  "P0303": {
+    "plain_explanation": "Cylinder 3 is misfiring, so the engine is not firing on all cylinders.",
+    "common_causes": [
+      "Faulty spark plug or ignition coil on cylinder 3",
+      "Clogged or failing fuel injector on cylinder 3"
+    ],
+    "symptoms": [
+      "Engine shaking",
+      "Loss of engine power"
+    ],
+    "diy_steps": [],
+    "risk_if_ignored": "Can damage the catalytic converter and accelerate internal engine wear."
+  },
+  "P0304": {
+    "plain_explanation": "Cylinder 4 is misfiring, so the engine is not firing on all cylinders.",
+    "common_causes": [
+      "Faulty spark plug or ignition coil on cylinder 4",
+      "Clogged or failing fuel injector on cylinder 4"
+    ],
+    "symptoms": [
+      "Engine shaking",
+      "Loss of engine power"
+    ],
+    "diy_steps": [],
+    "risk_if_ignored": "Can damage the catalytic converter and accelerate internal engine wear."
+  },
+  "P0400": {
+    "plain_explanation": "Exhaust gas recirculation (EGR) flow is restricted, usually from carbon buildup in the valve or passages.",
+    "common_causes": [
+      "Heavy carbon buildup on the EGR valve",
+      "Clogged EGR passages",
+      "Disconnected vacuum line or EGR electrical plug"
+    ],
+    "symptoms": [
+      "Rough idle",
+      "Sluggish acceleration",
+      "Sometimes no noticeable symptoms while driving"
+    ],
+    "diy_steps": [
+      "Shut off the engine and wait for it to cool down completely.",
+      "Check the vacuum hoses and electrical connector at the EGR valve to make sure none are loose or cracked."
+    ],
+    "risk_if_ignored": "Fuel use goes up, exhaust emissions exceed limits, and engine knocking can develop over time."
+  },
+  "P0420": {
+    "plain_explanation": "The catalytic converter is cleaning exhaust less effectively than normal, or the downstream oxygen (O2) sensor is wearing out.",
+    "common_causes": [
+      "Aging catalytic converter",
+      "Failing downstream oxygen (O2) sensor",
+      "Exhaust leak ahead of the sensor"
+    ],
+    "symptoms": [
+      "Check engine light stays on, though the car usually drives normally in the short term"
+    ],
+    "diy_steps": [],
+    "risk_if_ignored": "Exhaust emissions exceed legal limits. If the catalytic converter clogs, the car loses power and the engine can overheat."
+  },
+  "P0128": {
+    "plain_explanation": "Engine coolant is warming up more slowly than normal, usually because the thermostat is stuck open or the coolant level is low.",
+    "common_causes": [
+      "Thermostat stuck open",
+      "Low coolant level",
+      "Inaccurate coolant temperature sensor"
+    ],
+    "symptoms": [
+      "Temperature gauge climbs slowly or stays lower than normal",
+      "Slightly higher fuel consumption"
+    ],
+    "diy_steps": [
+      "Wait until the engine is completely cool. Never open the radiator cap while the engine is hot.",
+      "Check the coolant level in the overflow reservoir to see if it sits between MIN and MAX. If it is very low, top it up and watch for leaks."
+    ],
+    "risk_if_ignored": "The engine never reaches normal operating temperature, which increases fuel use. If coolant is leaking, it can eventually cause overheating."
+  },
+  "P0126": {
+    "plain_explanation": "Engine coolant is not reaching stable operating temperature. This is often caused by an electric thermostat control valve stuck open (common on Mazda3 and CX-30).",
+    "diy_steps": [],
+    "risk_if_ignored": "Fuel consumption increases, and if the valve later sticks closed, the engine can overheat."
+  },
+  "P0562": {
+    "plain_explanation": "The 12V electrical system voltage is low. Common causes are a weak 12V battery, loose battery terminals, a failing alternator, or a DC/DC converter in a hybrid or EV not charging properly.",
+    "common_causes": [
+      "Aging 12V battery",
+      "Loose or corroded battery terminals",
+      "Alternator or DC/DC converter not charging"
+    ],
+    "symptoms": [
+      "Slow engine cranking",
+      "Dim dashboard lights or multiple warning lights turning on at once"
+    ],
+    "diy_steps": [
+      "Shut off the engine and check that the 12V battery terminals are tight and free of heavy corrosion.",
+      "On a hybrid or EV, only check the 12V battery. Do not touch any other wiring or components.",
+      "If the red battery warning light stays on after starting, the charging system may be failing. Visit a service center right away."
+    ],
+    "risk_if_ignored": "The car can stall while driving or refuse to power on after you park."
+  },
+  "P0524": {
+    "plain_explanation": "Engine oil pressure is dangerously low, so the engine is not getting enough lubrication. On wet-belt engines, belt debris can clog the oil pickup strainer.",
+    "diy_steps": [],
+    "risk_if_ignored": "Running or driving the engine for even a few minutes can seize the bearings and destroy the entire engine."
+  },
+  "P055F": {
+    "plain_explanation": "Engine oil pressure is outside the safe range. This is common on wet-belt diesel engines when disintegrating belt debris clogs the oil pickup strainer.",
+    "diy_steps": [],
+    "risk_if_ignored": "Oil cannot reach the engine and turbocharger fast enough, risking immediate engine and turbo failure."
+  },
+  "P06DD": {
+    "plain_explanation": "The oil pressure control system is stuck in low-pressure mode, so the engine may not get enough oil.",
+    "diy_steps": [],
+    "risk_if_ignored": "The engine and turbocharger can starve for oil and suffer severe damage."
+  },
+  "P252F": {
+    "plain_explanation": "Engine oil level is too high due to dilution. On diesel engines, this usually happens when unburned fuel leaks into the oil pan during incomplete DPF regeneration cycles.",
+    "diy_steps": [],
+    "risk_if_ignored": "Diluted oil loses its ability to lubricate, which can ruin engine bearings or trigger diesel runaway (the engine revving out of control). Never force a DPF regeneration before changing the oil."
+  },
+  "P0217": {
+    "plain_explanation": "The engine is overheating past its safe temperature limit.",
+    "diy_steps": [],
+    "risk_if_ignored": "Can warp the cylinder head, blow the head gasket, and cause severe engine damage. Never open the radiator cap while the engine is hot."
+  },
+  "P0218": {
+    "plain_explanation": "Transmission fluid in the CVT or automatic gearbox is dangerously hot.",
+    "diy_steps": [],
+    "risk_if_ignored": "The fluid breaks down immediately, which can burn the clutches or CVT belt and ruin the entire transmission."
+  },
+  "P261B": {
+    "plain_explanation": "The electric water pump for the engine is stuck and not spinning (common on Toyota hybrids).",
+    "diy_steps": [],
+    "risk_if_ignored": "Coolant stops circulating, so the engine can overheat quickly and warp the cylinder head."
+  },
+  "P0016": {
+    "plain_explanation": "The crankshaft and camshaft are out of sync. This can be caused by a jumped timing belt, a stretched timing chain, or a stuck VVT actuator.",
+    "diy_steps": [],
+    "risk_if_ignored": "If the timing belt or chain slips further, the valves can strike the pistons and destroy the engine."
+  },
+  "P0087": {
+    "plain_explanation": "Fuel pressure in the rail is lower than normal. Common causes are a clogged fuel filter, a worn suction control valve (SCV), or a failing high-pressure fuel pump.",
+    "diy_steps": [],
+    "risk_if_ignored": "The car may drop into limp mode, lose acceleration, or stall while driving."
+  },
+  "P0088": {
+    "plain_explanation": "Fuel pressure in the common-rail or direct-injection rail is dangerously high, often from a stuck pressure control valve (SCV).",
+    "diy_steps": [],
+    "risk_if_ignored": "High-pressure fuel lines can leak or burst, creating a fire hazard and damaging the injectors."
+  },
+  "P0093": {
+    "plain_explanation": "The system detected a large fuel leak in the high-pressure fuel system.",
+    "diy_steps": [],
+    "risk_if_ignored": "Pressurized fuel can spray inside the engine bay, risking a fire or sudden engine shutdown."
+  },
+  "P2463": {
+    "plain_explanation": "The diesel particulate filter (DPF) is clogged with soot. The car usually reduces engine power.",
+    "diy_steps": [],
+    "risk_if_ignored": "The DPF can block completely and require full replacement, and diesel fuel can dilute the engine oil. Check the engine oil dipstick level as well."
+  },
+  "P2002": {
+    "plain_explanation": "The diesel particulate filter (DPF) is working below normal efficiency. It may be clogging, cracked, or have a leaking pressure sensor hose.",
+    "diy_steps": [],
+    "risk_if_ignored": "Fuel consumption rises, engine power gets limited, and soot buildup leads to costlier repairs."
+  },
+  "P2458": {
+    "plain_explanation": "DPF soot regeneration is taking too long and failing to finish. This often happens with short city trips or faulty injectors or sensors.",
+    "diy_steps": [],
+    "risk_if_ignored": "Unburned diesel can build up in the engine oil and reduce lubrication."
+  },
+  "P242F": {
+    "plain_explanation": "The DPF is full of ash that cannot be burned off by regeneration. It needs to be removed for cleaning or replaced.",
+    "diy_steps": [],
+    "risk_if_ignored": "High exhaust backpressure can damage the turbocharger and engine."
+  },
+  "P2457": {
+    "plain_explanation": "The exhaust gas recirculation (EGR) cooler is not working properly. It may be clogged or leaking coolant.",
+    "diy_steps": [],
+    "risk_if_ignored": "On some diesel engines (such as BMW B47 or Ford), coolant leaking into the EGR system can melt the intake manifold or cause a fire. If coolant drops, white smoke appears, or you smell burning, pull over and shut off the engine right away."
+  },
+  "P20EE": {
+    "plain_explanation": "The AdBlue (SCR) emissions system is operating below target. Common causes are a crystallized injector, degraded fluid, or a faulty NOx sensor.",
+    "diy_steps": [],
+    "risk_if_ignored": "Many modern diesel cars start a mileage countdown and will lock out engine restart once it reaches zero."
+  },
+  "P0471": {
+    "plain_explanation": "The exhaust pressure sensor is giving an abnormal reading, usually from soot clogging the sensor or its tube (common on Mazda2 1.5D and Nissan Navara).",
+    "diy_steps": [],
+    "risk_if_ignored": "The car may stop running DPF regenerations and cut power into limp mode."
+  },
+  "P0841": {
+    "plain_explanation": "The CVT fluid pressure sensor is reading out of range, or hydraulic pressure inside the transmission is starting to drop.",
+    "diy_steps": [],
+    "risk_if_ignored": "The CVT belt can slip and ruin the entire transmission."
+  },
+  "P0868": {
+    "plain_explanation": "Transmission fluid pressure is too low. The oil pump, valve body, or transmission filter may be failing.",
+    "diy_steps": [],
+    "risk_if_ignored": "Continuing to drive causes the transmission to slip and suffer severe internal damage."
+  },
+  "P2764": {
+    "plain_explanation": "The torque converter lock-up solenoid in the CVT valve body has an open or short circuit (common on Subaru Lineartronic transmissions).",
+    "diy_steps": [],
+    "risk_if_ignored": "The transmission can shudder, fluid can overheat, and driver-assistance systems may turn off."
+  },
+  "P2646": {
+    "plain_explanation": "The VTEC variable valve system cannot engage. Common causes are a faulty VTEC oil pressure switch, a clogged filter screen, or low engine oil.",
+    "diy_steps": [],
+    "risk_if_ignored": "The ECU limits engine RPM to a low cap, leaving you unable to accelerate or pass safely."
+  },
+  "P052E": {
+    "plain_explanation": "The crankcase ventilation (PCV) regulator valve is malfunctioning. On Mercedes M274 and M264 engines, oil can wick through the wiring harness straight into the ECU.",
+    "diy_steps": [],
+    "risk_if_ignored": "If left alone, oil can travel down the wiring harness and destroy the expensive ECU."
+  },
+  "P0A80": {
+    "plain_explanation": "The hybrid or EV high-voltage battery pack has degraded or its cell voltages are out of balance.",
+    "diy_steps": [],
+    "risk_if_ignored": "The car may drop into limp mode or shut down on its own. Never open the battery pack yourself."
+  },
+  "P0AA6": {
+    "plain_explanation": "High voltage electricity is leaking to the vehicle chassis. Possible causes include water intrusion or a fault in the electric A/C compressor, inverter, onboard charger, or high-voltage wiring.",
+    "diy_steps": [],
+    "risk_if_ignored": "Risk of fatal electric shock or short circuit. Do not plug in to charge and never touch orange cables. Park, power off the car, and call a tow truck."
+  },
+  "P0A7E": {
+    "plain_explanation": "The high-voltage battery pack has exceeded its safe temperature limit.",
+    "diy_steps": [],
+    "risk_if_ignored": "Risk of battery fire (thermal runaway). Park in an open area away from buildings, power off the car, and step away immediately."
+  },
+  "P0A93": {
+    "plain_explanation": "The high-voltage inverter cooling system is not working, usually because the inverter coolant pump has failed.",
+    "diy_steps": [],
+    "risk_if_ignored": "The inverter can overheat, shut the car down mid-drive, or suffer expensive internal burn damage."
+  },
+  "P0A94": {
+    "plain_explanation": "The DC/DC converter that steps high voltage down to 12V is malfunctioning, so the 12V battery is not being charged.",
+    "diy_steps": [],
+    "risk_if_ignored": "Once the 12V battery drains, the car cuts electrical power and shuts down while driving."
+  },
+  "U0111": {
+    "plain_explanation": "The main control unit lost communication with the high-voltage battery controller (BMS/BECM). This can come from a weak 12V battery, a CAN wiring issue, or a faulty BMS.",
+    "diy_steps": [],
+    "risk_if_ignored": "The car may open the high-voltage battery relays, leaving it unable to drive or restart."
+  }
+}

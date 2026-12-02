@@ -1,0 +1,179 @@
+{
+  "ford": {
+    "P1299": {
+      "system_group": "cooling_system",
+      "raw_description_en": "Cylinder Head Overtemperature Protection Active",
+      "tier": "STOP_IMMEDIATELY",
+      "can_drive": "do_not_drive",
+      "diy_allowed": false
+    }
+  },
+  "hyundai": {
+    "P1A90": {
+      "system_group": "hybrid_ev_hv",
+      "raw_description_en": "ICCU DC/DC Converter Input Voltage Sensor Fault",
+      "tier": "STOP_IMMEDIATELY",
+      "can_drive": "do_not_drive",
+      "diy_allowed": false,
+      "high_voltage_warning": true
+    },
+    "P1186": {
+      "system_group": "fuel_injection",
+      "raw_description_en": "Minimum Fuel Pressure Monitoring Fault (CRDi)",
+      "tier": "VISIT_SERVICE",
+      "can_drive": "caution_short_distance",
+      "diy_allowed": false
+    }
+  },
+  "kia": {
+    "P1186": {
+      "system_group": "fuel_injection",
+      "raw_description_en": "Minimum Fuel Pressure Monitoring Fault (CRDi)",
+      "tier": "VISIT_SERVICE",
+      "can_drive": "caution_short_distance",
+      "diy_allowed": false
+    }
+  },
+  "isuzu": {
+    "P1095": {
+      "system_group": "fuel_injection",
+      "raw_description_en": "Fuel Rail Pressure Limiter Valve Open",
+      "tier": "STOP_IMMEDIATELY",
+      "can_drive": "do_not_drive",
+      "diy_allowed": false
+    },
+    "P1093": {
+      "system_group": "fuel_injection",
+      "raw_description_en": "Fuel Rail Pressure Too Low During Power Enrichment",
+      "tier": "VISIT_SERVICE",
+      "can_drive": "caution_short_distance",
+      "diy_allowed": false
+    },
+    "P1094": {
+      "system_group": "fuel_injection",
+      "raw_description_en": "Fuel Rail Pressure Low (Leak/Supply Fault)",
+      "tier": "VISIT_SERVICE",
+      "can_drive": "caution_short_distance",
+      "diy_allowed": false
+    }
+  },
+  "mitsubishi": {
+    "P1272": {
+      "system_group": "fuel_injection",
+      "raw_description_en": "Fuel Rail Pressure Limiter Valve Malfunction",
+      "tier": "STOP_IMMEDIATELY",
+      "can_drive": "do_not_drive",
+      "diy_allowed": false
+    },
+    "P1498": {
+      "system_group": "dpf_aftertreatment",
+      "raw_description_en": "DPF Overloading (Excessive Soot Accumulation)",
+      "tier": "VISIT_SERVICE",
+      "can_drive": "caution_short_distance",
+      "diy_allowed": false
+    }
+  },
+  "nissan": {
+    "P31E7": {
+      "system_group": "hybrid_ev_hv",
+      "raw_description_en": "HV System Restart Inhibition / Lockout",
+      "tier": "STOP_IMMEDIATELY",
+      "can_drive": "do_not_drive",
+      "diy_allowed": false,
+      "high_voltage_warning": true
+    },
+    "P17F0": {
+      "system_group": "transmission",
+      "raw_description_en": "CVT Judder (Belt/Pulley Slip Inspection)",
+      "tier": "VISIT_SERVICE",
+      "can_drive": "caution_short_distance",
+      "diy_allowed": false
+    },
+    "P17F1": {
+      "system_group": "transmission",
+      "raw_description_en": "CVT Judder (Valve Body Inspection)",
+      "tier": "VISIT_SERVICE",
+      "can_drive": "caution_short_distance",
+      "diy_allowed": false
+    }
+  },
+  "toyota": {
+    "P3000": {
+      "system_group": "hybrid_ev_hv",
+      "raw_description_en": "HV Battery Control System Malfunction",
+      "tier": "VISIT_SERVICE",
+      "can_drive": "caution_short_distance",
+      "diy_allowed": false,
+      "high_voltage_warning": true
+    },
+    "P1229": {
+      "system_group": "fuel_injection",
+      "raw_description_en": "Fuel Pump System (Over-feed / SCV Fault)",
+      "tier": "VISIT_SERVICE",
+      "can_drive": "caution_short_distance",
+      "diy_allowed": false
+    },
+    "P1251": {
+      "system_group": "turbo_boost",
+      "raw_description_en": "Step Motor for Turbocharger Control Circuit (Overboost)",
+      "tier": "VISIT_SERVICE",
+      "can_drive": "caution_short_distance",
+      "diy_allowed": false
+    },
+    "P1601": {
+      "system_group": "fuel_injection",
+      "raw_description_en": "Injector Compensation Code Error",
+      "tier": "VISIT_SERVICE",
+      "can_drive": "caution_short_distance",
+      "diy_allowed": false
+    },
+    "P1604": {
+      "system_group": "fuel_injection",
+      "raw_description_en": "Startability Malfunction",
+      "tier": "VISIT_SERVICE",
+      "can_drive": "caution_short_distance",
+      "diy_allowed": false
+    },
+    "P3190": {
+      "system_group": "fuel_air_metering",
+      "raw_description_en": "Poor Engine Power (Hybrid ICE Output Low)",
+      "tier": "VISIT_SERVICE",
+      "can_drive": "caution_short_distance",
+      "diy_allowed": false
+    }
+  },
+  "mg": {
+    "P1B65": {
+      "system_group": "hybrid_ev_hv",
+      "raw_description_en": "Drive Motor / MCU Fault",
+      "tier": "VISIT_SERVICE",
+      "can_drive": "caution_short_distance",
+      "diy_allowed": false,
+      "high_voltage_warning": true
+    },
+    "P1B41": {
+      "system_group": "hybrid_ev_hv",
+      "raw_description_en": "HV System / MCU Control Fault",
+      "tier": "VISIT_SERVICE",
+      "can_drive": "caution_short_distance",
+      "diy_allowed": false,
+      "high_voltage_warning": true
+    },
+    "P1B07": {
+      "system_group": "hybrid_ev_hv",
+      "raw_description_en": "BMS / HV Shutdown Fault",
+      "tier": "VISIT_SERVICE",
+      "can_drive": "caution_short_distance",
+      "diy_allowed": false,
+      "high_voltage_warning": true
+    },
+    "P1B40": {
+      "system_group": "hybrid_ev_hv",
+      "raw_description_en": "BMS / HV System Fault",
+      "tier": "VISIT_SERVICE",
+      "can_drive": "caution_short_distance",
+      "diy_allowed": false,
+      "high_voltage_warning": true
+    }
+  }
+}

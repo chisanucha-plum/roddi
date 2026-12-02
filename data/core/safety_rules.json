@@ -1,0 +1,236 @@
+{
+  "version": "2026.12.02",
+  "rules": [
+    {
+      "id": "mil_flashing",
+      "when": {
+        "mil_status": "flashing"
+      },
+      "tier": "STOP_IMMEDIATELY",
+      "diy_allowed": false
+    },
+    {
+      "id": "hv_stop_immediately",
+      "when": {
+        "code_in": [
+          "P0AA6",
+          "P0A7E",
+          "P0AA1",
+          "P0AA4",
+          "P0A0A",
+          "P0A0B",
+          "P0A0C",
+          "P0A0D",
+          "P0A95",
+          "P0A93",
+          "P0C73",
+          "P0A94"
+        ]
+      },
+      "tier": "STOP_IMMEDIATELY",
+      "diy_allowed": false,
+      "high_voltage_warning": true
+    },
+    {
+      "id": "hv_system",
+      "when": {
+        "code_prefix": [
+          "P0A",
+          "P0B",
+          "P0C",
+          "P0D",
+          "P0E"
+        ]
+      },
+      "tier": "VISIT_SERVICE",
+      "diy_allowed": false,
+      "high_voltage_warning": true
+    },
+    {
+      "id": "hv_oem_prefix",
+      "when": {
+        "code_prefix": [
+          "P1A",
+          "P1B",
+          "P1C"
+        ],
+        "powertrain": [
+          "hev",
+          "phev",
+          "bev",
+          "unknown"
+        ]
+      },
+      "tier": "VISIT_SERVICE",
+      "diy_allowed": false,
+      "high_voltage_warning": true
+    },
+    {
+      "id": "hv_can_comm",
+      "when": {
+        "code_in": [
+          "U0110",
+          "U0111",
+          "U0112",
+          "U0293",
+          "U0298"
+        ]
+      },
+      "tier": "VISIT_SERVICE",
+      "diy_allowed": false,
+      "high_voltage_warning": true
+    },
+    {
+      "id": "hv_system_group",
+      "when": {
+        "system_group": [
+          "hybrid_ev_hv"
+        ]
+      },
+      "tier": "VISIT_SERVICE",
+      "diy_allowed": false,
+      "high_voltage_warning": true
+    },
+    {
+      "id": "oil_pressure",
+      "when": {
+        "code_in": [
+          "P0520",
+          "P0521",
+          "P0522",
+          "P0523",
+          "P0524",
+          "P055F",
+          "P06DD",
+          "P06DA",
+          "P06DE",
+          "P25AE",
+          "P2B57"
+        ]
+      },
+      "tier": "STOP_IMMEDIATELY",
+      "diy_allowed": false
+    },
+    {
+      "id": "oil_dilution",
+      "when": {
+        "code_in": [
+          "P252F"
+        ]
+      },
+      "tier": "STOP_IMMEDIATELY",
+      "diy_allowed": false
+    },
+    {
+      "id": "overheat",
+      "when": {
+        "code_in": [
+          "P0217",
+          "P0218",
+          "P261B"
+        ]
+      },
+      "tier": "STOP_IMMEDIATELY",
+      "diy_allowed": false
+    },
+    {
+      "id": "fuel_high_pressure",
+      "when": {
+        "code_in": [
+          "P0088",
+          "P0093"
+        ]
+      },
+      "tier": "STOP_IMMEDIATELY",
+      "diy_allowed": false
+    },
+    {
+      "id": "timing_sync",
+      "when": {
+        "code_in": [
+          "P0016",
+          "P0017",
+          "P0018",
+          "P0019"
+        ]
+      },
+      "tier": "STOP_IMMEDIATELY",
+      "diy_allowed": false
+    },
+    {
+      "id": "chassis_brake",
+      "when": {
+        "code_prefix": [
+          "C0",
+          "C1",
+          "C2"
+        ]
+      },
+      "tier": "VISIT_SERVICE",
+      "diy_allowed": false
+    },
+    {
+      "id": "airbag_body",
+      "when": {
+        "code_prefix": [
+          "B00",
+          "B01"
+        ]
+      },
+      "tier": "VISIT_SERVICE",
+      "diy_allowed": false
+    },
+    {
+      "id": "coolant_sensor_and_valve",
+      "when": {
+        "code_in": [
+          "P0115",
+          "P0117",
+          "P0118",
+          "P2681",
+          "P2682",
+          "P26A3",
+          "P26A5"
+        ]
+      },
+      "tier": "VISIT_SERVICE",
+      "diy_allowed": false
+    },
+    {
+      "id": "critical_system_group",
+      "when": {
+        "system_group": [
+          "engine_oil_pressure",
+          "fuel_injection",
+          "turbo_boost",
+          "ignition_misfire",
+          "ignition_timing",
+          "ignition_coil",
+          "transmission",
+          "ecu_computer",
+          "network_can",
+          "throttle_control",
+          "dpf_aftertreatment",
+          "egr_cooler",
+          "hybrid_ev_hv",
+          "chassis_abs",
+          "body_srs"
+        ]
+      },
+      "tier": "VISIT_SERVICE",
+      "diy_allowed": false
+    },
+    {
+      "id": "bev_floor",
+      "when": {
+        "powertrain": [
+          "bev"
+        ],
+        "requires_fault": true
+      },
+      "tier": "VISIT_SERVICE",
+      "diy_allowed": false,
+      "high_voltage_warning": true
+    }
+  ]
+}
